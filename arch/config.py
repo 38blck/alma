@@ -10,6 +10,9 @@ from libqtile.utils import guess_terminal
 mod = "mod4"
 terminal = guess_terminal()
 
+# Color palette
+clr_palette=["202020", "fff8d8", "cbc028", "c3d812", "c0ee5b", "8fe34d", "78e66a", "40fe80", "00da84"]
+
 keys = [
     # A list of available commands that can be bound to keys can be found
     # at https://docs.qtile.org/en/latest/manual/config/lazy.html
@@ -43,7 +46,7 @@ keys = [
     Key([mod], "t", lazy.window.toggle_floating(), desc="Toggle floating on the focused window"),
     Key([mod, "control"], "r", lazy.reload_config(), desc="Reload the config"),
     Key([mod, "control"], "q", lazy.shutdown(), desc="Shutdown Qtile"),
-    Key([mod], "r", lazy.spawn("dmenu_run -fn 'Hack Nerd Font Propo-10'")),
+    Key([mod], "r", lazy.spawn("rofi -show run")),
     # Sound
     Key([], "XF86AudioMute", lazy.spawn("amixer -q set Master toggle")),
     Key([], "XF86AudioLowerVolume", lazy.spawn("amixer -q sset Master 2%- unmute")),
@@ -98,18 +101,12 @@ for i in groups:
         ]
     )
 
-# Monochromatic colors
-m_clr=["202020", "fff8d8"]
-# Widget colors
-w_clr=["cbc028", "c3d812", "c0ee5b", "8fe34d", "78e66a", "40fe80", "00da84"]
-
 layouts = [
     layout.Columns(
-        border_focus=w_clr[0],
-        border_focus_stack=w_clr[0],
-        border_normal=(w_clr[0] + "40"),
-        border_normal_stack=(w_clr[0] + "40"),
-        border_on_single=True,
+        border_focus=clr_palette[6],
+        border_focus_stack=clr_palette[6],
+        border_normal=(clr_palette[6] + "40"),
+        border_normal_stack=(clr_palette[6] + "40"),
         margin=8
     )
 ]
@@ -125,46 +122,41 @@ screens = [
         bottom=bar.Bar(
             [
                 widget.GroupBox(
-                    active=m_clr[1],
+                    active=clr_palette[1],
                     borderwidth=1,
                     hide_unused=True,
-                    highlight_color=[(m_clr[0] + "00"), (w_clr[6] + "80")],
+                    highlight_color=[(clr_palette[0] + "00"), (clr_palette[8] + "80")],
                     highlight_method="line",
-                    this_current_screen_border=w_clr[6],
-                    this_screen_border=w_clr[6],
-                    inactive=(m_clr[1] + "80")
+                    this_current_screen_border=clr_palette[8],
+                    this_screen_border=clr_palette[8],
+                    inactive=(clr_palette[1] + "80")
                 ),
 
-                widget.TextBox(
-                    fmt="󰅂",
-                    foreground=(m_clr[1] + "80")
-                ),
-
-                widget.WindowName(foreground=m_clr[1]),
+                widget.WindowName(foreground=clr_palette[1]),
 
                 widget.KeyboardLayout(
-                    background=w_clr[0],
+                    background=clr_palette[2],
                     configured_keyboards=['us altgr-intl'],
                     display_map={"us altgr-intl":"usai"},
                     fmt=" {}",
-                    foreground=m_clr[0]
+                    foreground=clr_palette[0]
                 ),
 
                 widget.Sep(
-                    foreground=(m_clr[0] + "00"),
+                    foreground=(clr_palette[0] + "00"),
                     linewidth=4,
                     padding=0,
                     size_percent=100
                 ),
                 
                 widget.Volume(
-                    background=w_clr[1],
+                    background=clr_palette[3],
                     fmt=" {}",
-                    foreground=m_clr[0]
+                    foreground=clr_palette[0]
                 ),
 
                 widget.Sep(
-                    foreground=(m_clr[0] + "00"),
+                    foreground=(clr_palette[0] + "00"),
                     linewidth=4,
                     padding=0,
                     size_percent=100
@@ -172,71 +164,71 @@ screens = [
 
                 # Espacio para agregar el bluetooth
                 widget.TextBox(
-                    background=w_clr[2],
+                    background=clr_palette[4],
                     fmt="BT",
-                    foreground=m_clr[0]
+                    foreground=clr_palette[0]
                 ),
 
                 widget.Sep(
-                    foreground=(m_clr[0] + "00"),
+                    foreground=(clr_palette[0] + "00"),
                     linewidth=4,
                     padding=0,
                     size_percent=100
                 ),
 
                 widget.Wlan(
-                    background=w_clr[3],
+                    background=clr_palette[5],
                     ethernet_interface="enp2s0",
                     #ethernet_message_format="",
                     format=" {quality}",
                     interface="wlo1",
-                    foreground=m_clr[0],
+                    foreground=clr_palette[0],
                     update_interval=2
                 ),
 
                 widget.Sep(
-                    foreground=(m_clr[0] + "00"),
+                    foreground=(clr_palette[0] + "00"),
                     linewidth=4,
                     padding=0,
                     size_percent=100
                 ),
 
                 widget.Backlight(
-                    background=w_clr[4],
+                    background=clr_palette[6],
                     fmt=" {}",
-                    foreground=m_clr[0]
+                    foreground=clr_palette[0]
                 ),
 
                 widget.Sep(
-                    foreground=(m_clr[0] + "00"),
+                    foreground=(clr_palette[0] + "00"),
                     linewidth=4,
                     padding=0,
                     size_percent=100
                 ),
 
                 widget.Battery(
-                    background=w_clr[5],
+                    background=clr_palette[7],
                     fmt=" {}",
-                    foreground=m_clr[0],
+                    foreground=clr_palette[0],
                     update_interval=2
                 ),
 
                 widget.Sep(
-                    foreground=(m_clr[0] + "00"),
+                    foreground=(clr_palette[0] + "00"),
                     linewidth=4,
                     padding=0,
                     size_percent=100
                 ),
 
                 widget.Clock(
-                    background=w_clr[6],
-                    foreground=m_clr[0],
+                    background=clr_palette[8],
+                    foreground=clr_palette[0],
                     #format="%a %b/%d/%y %H:%M"
                     format="%H:%M"
                 )
             ],
             24,
-            background=(m_clr[0] + "bf")
+            background=(clr_palette[0] + "bf")
         ),
         background="#000000",
         wallpaper="~/Pictures/Wallpapers/edu-lins-pIe9a3CWB4A-unsplash.jpg",
