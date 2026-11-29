@@ -2,7 +2,6 @@
 
 ### To-Do
 
-- Documentar la instalación de nodejs.
 - Crear un script para mostrar la fecha completa al hacer clic en el widget Clock. Mostraría la fecha ($ date) y abajo el mes ($ cal). Se me ocurre que tendría que refrescarse cada par de segundos para comprobar la fecha en tiempo real (por el cambio a la media noche). También, que al presionar la flecha direccional izquierda/derecha se pase al anterior/siguiente mes, con "ctrl" hacer saltos de 6 meses y con "ctrl+shift" saltos de un año, al presionar "r" regresa al mes actual, al presionar "esc/c" cierra el programa.
 - Investigar como funcionan los screen lockers y configurar.
 - Hacer funcionar las mute keys.
@@ -194,7 +193,7 @@ $ ping -c 4 archlinux.org
 Instalé los paquetes base:
 
 ```text
-$ sudo pacman -S xorg qtile alacritty firefox git neovim noto-fonts noto-fonts-cjk noto-fonts-emoji ttf-hack-nerd dmenu
+$ sudo pacman -S xorg qtile alacritty firefox git neovim noto-fonts noto-fonts-cjk noto-fonts-emoji ttf-hack-nerd rofi
 ```
 
 ***Nota**: En la selección de dependencias de Firefox, escoger lib32-pipewire-jack*.
@@ -230,9 +229,12 @@ $ curl --create-dirs -o ~/.config/alacritty/alacritty.toml https://raw.githubuse
 
 $ curl --create-dirs -o ~/.config/qtile/config.py https://raw.githubusercontent.com/38blck/alma/main/arch/config.py
 $ curl --create-dirs -o ~/Pictures/Wallpapers/edu-lins-pIe9a3CWB4A-unsplash.jpg https://raw.githubusercontent.com/38blck/alma/main/arch/wallpapers/edu-lins-pIe9a3CWB4A-unsplash.jpg
+$ curl --create-dirs -o ~/.config/rofi/config.rasi https://raw.githubusercontent.com/38blck/alma/main/arch/config.rasi
 
 $ curl --create-dirs -o ~/.config/nvim/init.lua https://raw.githubusercontent.com/38blck/alma/main/arch/init.lua
 ```
+
+Recargué qtile (Super + Ctrl + R) con las configuraciones ya restauradas.
 
 ***Nota**: Reinicié tantas veces la computadora que no sé hasta que punto esto sea un requisito**.
 
