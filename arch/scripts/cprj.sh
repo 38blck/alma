@@ -8,7 +8,7 @@ exec_cprj() {
 			if [[ $dir_children_count -eq 1 ]]; then
 				local sel_first_dir_children="$(find "${directory}" -mindepth 1 -maxdepth 1 -type d | awk "NR==1" | sed "s/ \// /g")"
 				local target_dir="$(basename ${sel_first_dir_children})"
-				local prompt_blue=$'\e[34m'
+				local prompt_blue=$'\e[1;34m'
 				local prompt_reset=$'\e[0m'
 				echo "Projects directory contains one subdirectory."
 				read -p "Move to ${prompt_blue}${target_dir}${prompt_reset}? [Y/n]: " response
@@ -25,7 +25,7 @@ exec_cprj() {
 				done
 			else
 				local print_dir_children=""
-				local prompt_blue=$'\e[34m'
+				local prompt_blue=$'\e[1;34m'
 				local prompt_reset=$'\e[0m'
 				check_dir_children() {
 					local iterator=1
