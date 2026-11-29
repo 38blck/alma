@@ -24,7 +24,7 @@ Esta bitácora es para documentar el proceso de configuración de Arch, desde la
 
 Un gran amigo me regaló una laptop que tenía arrumbada, se me ocurrió que con la fluidez y libertad de Linux podría sacarle el máximo provecho a esa computadora viejita. Ya sabes, el típico proyecto de revivir una máquina modesta de hace una década y ser completamente funcional en la actualidad con tareas que no sean tan demandantes (al mismo tiempo, ser un resistente a la obsolescencia programada).
 
-Como me dijo mi abuelo alguna vez mientras se tomaba su cuarta caguama: La basura de un hombre, es el tesoro de otro.
+Como me dijo mi abuelo alguna vez mientras se tomaba su cuarta caguama: *La basura de un hombre, es el tesoro de otro*.
 
 **Especificaciones**:
 
@@ -196,7 +196,7 @@ Instalé los paquetes base:
 $ sudo pacman -S xorg qtile alacritty firefox git neovim noto-fonts noto-fonts-cjk noto-fonts-emoji ttf-hack-nerd rofi
 ```
 
-***Nota**: En la selección de dependencias de Firefox, escoger lib32-pipewire-jack*.
+***Nota**: En la selección de dependencias de Firefox, escogí lib32-pipewire-jack*.
 
 Reinicié otra vez y ejecuté el entorno gráfico:
 
@@ -236,14 +236,21 @@ $ curl --create-dirs -o ~/.config/nvim/init.lua https://raw.githubusercontent.co
 
 Recargué qtile (Super + Ctrl + R) con las configuraciones ya restauradas.
 
-***Nota**: Reinicié tantas veces la computadora que no sé hasta que punto esto sea un requisito**.
+***Nota**: Reinicié tantas veces la computadora que no sé hasta que punto esto sea un requisito*.
 
 ## Conexión a GitHub con SSH
 
-Instalé el paquete:
+Instalé el paquete necesario:
 
 ```text
 $ sudo pacman -S openssh
+```
+
+Configuré la identidad de git:
+
+```text
+$ git config --global user.name <name>
+$ git config --global user.email <github_email>
 ```
 
 Generé una key en ~/.ssh:
@@ -252,31 +259,12 @@ Generé una key en ~/.ssh:
 $ ssh-keygen -t ed25519 -C <github_email>
 ```
 
-Inicié el ssh-agent:
-
-```text
-$ eval "$(ssh-agent -s)"
-```
-
-Agregué la key al ssh-agent:
-
-```text
-$ ssh-add ~/.ssh/id_ed25519
-```
-
-Creé una SSH Key en GitHub copiando el contenido del archivo ~/.ssh/id_ed25519.pub.
+Creé una SSH Key en GitHub (*GitHub Settings* -> *SSH keys and GPG keys* -> *New SSH key*) copiando el contenido del archivo ~/.ssh/id_ed25519.pub.
 
 Comprobé la conexión:
 
 ```text
 $ ssh -T git@github.com
-```
-
-Configuré la identidad de git:
-
-```text
-$ git config --global user.name <name>
-$ git config --global user.email <github_email>
 ```
 
 ## Nodejs
@@ -295,7 +283,7 @@ Comprobé la instalación:
 $ nvm --version
 ```
 
-Instalé nodejs:
+Instalé la última versión de nodejs:
 
 ```text
 $ nvm install node
