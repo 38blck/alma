@@ -223,12 +223,12 @@ screens = [
                 widget.Clock(
                     background=clr_palette[8],
                     foreground=clr_palette[0],
-                    #format="%a %b/%d/%y %H:%M"
                     format="%H:%M"
                 )
             ],
             24,
-            background=(clr_palette[0] + "bf")
+            background=(clr_palette[0] + "bf"),
+            margin=[0, 8, 8, 8]
         ),
         background="#000000",
         wallpaper="~/Pictures/Wallpapers/edu-lins-pIe9a3CWB4A-unsplash.jpg",
