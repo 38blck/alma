@@ -138,7 +138,7 @@ screens = [
                     background=clr_palette[2],
                     configured_keyboards=['us altgr-intl'],
                     display_map={"us altgr-intl":"usai"},
-                    fmt=" {}",
+                    fmt="󰌌 {}",
                     foreground=clr_palette[0]
                 ),
 
@@ -151,7 +151,7 @@ screens = [
                 
                 widget.Volume(
                     background=clr_palette[3],
-                    fmt=" {}",
+                    fmt="󱄠 {}",
                     foreground=clr_palette[0]
                 ),
 
@@ -179,8 +179,8 @@ screens = [
                 widget.Wlan(
                     background=clr_palette[5],
                     ethernet_interface="enp2s0",
-                    #ethernet_message_format="",
-                    format=" {quality}",
+                    #ethernet_message_format="󰈀",
+                    format="󰖩 {quality}",
                     interface="wlo1",
                     foreground=clr_palette[0],
                     update_interval=2
@@ -195,7 +195,7 @@ screens = [
 
                 widget.Backlight(
                     background=clr_palette[6],
-                    fmt=" {}",
+                    fmt="󰖨 {}",
                     foreground=clr_palette[0]
                 ),
 
@@ -208,7 +208,7 @@ screens = [
 
                 widget.Battery(
                     background=clr_palette[7],
-                    fmt=" {}",
+                    fmt="󰁹 {}",
                     foreground=clr_palette[0],
                     update_interval=2
                 ),
@@ -267,6 +267,8 @@ floating_layout = layout.Floating(
         Match(wm_class="makebranch"),  # gitk
         Match(wm_class="maketag"),  # gitk
         Match(wm_class="ssh-askpass"),  # ssh-askpass
+        Match(wm_class="firefox", title="Picture-in-Picture"),
+        Match(wm_class="firefox", title="File Upload - Google Images \u2014 Mozilla Firefox"),
         Match(title="branchdialog"),    # gitk
         Match(title="pinentry"),    # GPG key password entry
     ]
