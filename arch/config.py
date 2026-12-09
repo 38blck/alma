@@ -107,7 +107,7 @@ layouts = [
         border_focus_stack=clr_palette[6],
         border_normal=(clr_palette[6] + "40"),
         border_normal_stack=(clr_palette[6] + "40"),
-        margin=8
+        margin=4
     )
 ]
 
@@ -228,7 +228,7 @@ screens = [
             ],
             24,
             background=(clr_palette[0] + "bf"),
-            margin=[0, 8, 8, 8]
+            margin=4
         ),
         background="#000000",
         wallpaper="~/Pictures/Wallpapers/edu-lins-pIe9a3CWB4A-unsplash.jpg",
@@ -267,8 +267,8 @@ floating_layout = layout.Floating(
         Match(wm_class="makebranch"),  # gitk
         Match(wm_class="maketag"),  # gitk
         Match(wm_class="ssh-askpass"),  # ssh-askpass
-        Match(wm_class="firefox", title="Picture-in-Picture"),
-        Match(wm_class="firefox", title="File Upload - Google Images \u2014 Mozilla Firefox"),
+        #Match(wm_class="firefox", title="Picture-in-Picture"),
+        #Match(wm_class="firefox", title="File Upload - Google Images \u2014 Mozilla Firefox"),
         Match(title="branchdialog"),    # gitk
         Match(title="pinentry"),    # GPG key password entry
     ]
