@@ -195,7 +195,7 @@ $ ping -c 4 archlinux.org
 Instalé los paquetes base:
 
 ```text
-$ sudo pacman -S xorg qtile alacritty firefox git neovim noto-fonts noto-fonts-cjk noto-fonts-emoji ttf-hack-nerd rofi
+$ sudo pacman -S qtile kitty ranger python-pillow firefox git neovim noto-fonts noto-fonts-cjk noto-fonts-emoji ttf-hack-nerd rofi
 ```
 
 ***Nota**: En la selección de dependencias de Firefox, escogí lib32-pipewire-jack*.
@@ -224,13 +224,17 @@ Restauré los dotfiles:
 
 ```text
 $ curl -o ~/.bashrc https://raw.githubusercontent.com/38blck/alma/main/arch/.bashrc
-$ curl --create-dirs -o ~/.Scripts/alacritty_prompt.sh https://raw.githubusercontent.com/38blck/alma/main/arch/scripts/alacritty_prompt.sh
+$ curl --create-dirs -o ~/.Scripts/kitty_prompt.sh https://raw.githubusercontent.com/38blck/alma/main/arch/scripts/kitty_prompt.sh
 $ curl --create-dirs -o ~/.Scripts/cprj.sh https://raw.githubusercontent.com/38blck/alma/main/arch/scripts/cprj.sh
 
-$ curl --create-dirs -o ~/.config/alacritty/alacritty.toml https://raw.githubusercontent.com/38blck/alma/main/arch/alacritty.toml
+$ curl --create-dirs -o ~/.config/kitty/kitty.conf https://raw.githubusercontent.com/38blck/alma/main/arch/kitty.conf
+
+$ ranger --copy-config=all
+$ curl --create-dirs -o ~/.config/ranger/rc.conf https://raw.githubusercontent.com/38blck/alma/main/arch/rc.conf
 
 $ curl --create-dirs -o ~/.config/qtile/config.py https://raw.githubusercontent.com/38blck/alma/main/arch/config.py
 $ curl --create-dirs -o ~/Pictures/Wallpapers/edu-lins-pIe9a3CWB4A-unsplash.jpg https://raw.githubusercontent.com/38blck/alma/main/arch/wallpapers/edu-lins-pIe9a3CWB4A-unsplash.jpg
+
 $ curl --create-dirs -o ~/.config/rofi/config.rasi https://raw.githubusercontent.com/38blck/alma/main/arch/config.rasi
 
 $ curl --create-dirs -o ~/.config/nvim/init.lua https://raw.githubusercontent.com/38blck/alma/main/arch/init.lua
