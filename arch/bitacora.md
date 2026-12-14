@@ -7,6 +7,8 @@
 - Hacer funcionar las media keys.
 - Crear una animación para cuando se haga un screenshot.
 - Documentar la configuración del bluetooth.
+- Personalizar rofi.
+- Configurar un file manager. Se me ocurre ranger pero al parecer no es tan cómodo, creo que thunar es una buena opción. Necesito entender como funciona el file browsing, por ejemplo en firefox.
 
 ### Índice
 
@@ -214,7 +216,7 @@ Primero, instalé los paquetes necesarios:
 $ sudo pacman -S pipewire pipewire-alsa pipewire-jack alsa-utils grim slurp wl-clipboard brightnessctl python-iwlib
 ```
 
-***Nota**: Para hacer capturas de pantalla antes se tiene que crear el directorio ~/Pictures/Screenshots*.
+***Nota**: Para hacer capturas de pantalla antes creé el directorio ~/Pictures/Screenshots*.
 
 No hice la gran cosa. En [r/unixporn](https://www.reddit.com/r/unixporn) he visto arroces muy bonitos, obras de arte dignas de admirar, aunque quisiera hacer algo parecido no tengo el conocimiento ni las ganas de construir algo así. Por el momento me conformo con una estética apenas cambiada.
 
@@ -234,7 +236,7 @@ $ curl --create-dirs -o ~/.config/rofi/config.rasi https://raw.githubusercontent
 $ curl --create-dirs -o ~/.config/nvim/init.lua https://raw.githubusercontent.com/38blck/alma/main/arch/init.lua
 ```
 
-Recargué qtile (Super + Ctrl + R) con las configuraciones ya restauradas.
+Recargué Qtile (Super + Ctrl + R) con las configuraciones ya restauradas.
 
 ***Nota**: Reinicié tantas veces la computadora que no sé hasta que punto esto sea un requisito*.
 
@@ -246,7 +248,7 @@ Instalé el paquete necesario:
 $ sudo pacman -S openssh
 ```
 
-Configuré la identidad de git:
+Configuré la identidad de Git:
 
 ```text
 $ git config --global user.name <name>
@@ -283,7 +285,7 @@ Comprobé la instalación:
 $ nvm --version
 ```
 
-Instalé la última versión de nodejs:
+Instalé la última versión de Nodejs:
 
 ```text
 $ nvm install node
@@ -304,7 +306,7 @@ $ npm install -g markserv
 
 ## Referencias
 
-- ArchWiki. [Installation guide](https://wiki.archlinux.org/title/Installation_guide).
+- [ArchWiki: Installation guide](https://wiki.archlinux.org/title/Installation_guide).
 - [Qtile docs](https://docs.qtile.org/en/stable/).
-- GitHub Docs. [Connecting to GitHub with SSH](https://docs.github.com/en/authentication/connecting-to-github-with-ssh).
-- Node Version Manager. [GitHub repository](https://github.com/nvm-sh/nvm)
+- [GitHub Docs: Connecting to GitHub with SSH](https://docs.github.com/en/authentication/connecting-to-github-with-ssh).
+- [Node Version Manager Repository](https://github.com/nvm-sh/nvm)
