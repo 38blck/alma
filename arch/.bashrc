@@ -17,8 +17,8 @@ cprj() {
 }
 
 # Window title and Prompt
-if [[ $TERM == "alacritty" ]]; then
-	PROMPT_COMMAND="source ~/.Scripts/alacritty_prompt.sh"
+if [[ $TERM == "xterm-kitty" ]]; then
+	PROMPT_COMMAND="source ~/.Scripts/kitty_prompt.sh"
 fi
 
 export NVM_DIR="$HOME/.nvm"
