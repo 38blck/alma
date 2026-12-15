@@ -26,12 +26,13 @@ exec_cprj() {
 			else
 				local print_dir_children=""
 				local prompt_blue=$'\e[1;34m'
+				local prompt_italic=$'\e[3m'
 				local prompt_reset=$'\e[0m'
 				check_dir_children() {
 					local iterator=1
 					while (( iterator < dir_children_count + 1 )); do
 						local target_dir="$(basename "$(find "${directory}" -mindepth 1 -maxdepth 1 -type d | awk "NR==${iterator}")")"
-						print_dir_children+="[${iterator}] ${prompt_blue}${target_dir}${prompt_reset} "
+						print_dir_children+="(${prompt_italic}${iterator}${prompt_reset})${prompt_blue}${target_dir}${prompt_reset} "
 						((iterator++))
 					done
 				}
