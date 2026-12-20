@@ -4,7 +4,7 @@ if vim.env.TERM == "linux" then
 			io.write("\n")
 		end,
 	})
-elseif vim.env.TERM == "alacritty" then
+elseif vim.env.TERM == "xterm-kitty" then
 	vim.api.nvim_set_hl(0, "Normal", { bg = "NONE", ctermbg = "NONE" })
 	vim.api.nvim_set_hl(0, "NormalNC", { bg = "NONE", ctermbg = "NONE" })
 	vim.api.nvim_set_hl(0, "SignColumn", { bg = "NONE", ctermbg = "NONE" })
