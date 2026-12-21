@@ -3,10 +3,12 @@ function prompt {
 	$CurrentDir = (Split-Path (Get-Location).Path -Leaf)
 	if ($GitBranch) {
 		$Host.UI.RawUI.WindowTitle = "PS | $CurrentDir ($GitBranch)"
-		return "> "
+		Write-Host " > " -BackgroundColor White -ForegroundColor Black -NoNewLine
+		return " "
 	}
 	else {
 		$Host.UI.RawUI.WindowTitle = "PS | $CurrentDir"
-		return "> "
+		Write-Host " > " -BackgroundColor White -ForegroundColor Black -NoNewLine
+		return " "
 	}
 }
