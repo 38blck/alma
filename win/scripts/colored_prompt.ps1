@@ -3,10 +3,8 @@ function prompt {
 	$CurrentDir = Split-Path (Get-Location).Path -Leaf
 
 	function RandomRGB {
-		$RedAdditive = Get-Random -Minimum 200 -Maximum 240
-		$GreenAdditive = Get-Random -Minimum 200 -Maximum 240
-		$BlueAdditive = Get-Random -Minimum 200 -Maximum 240
-		return "$RedAdditive;$GreenAdditive;$BlueAdditive"
+		function RandomAdd {Get-Random -Minimum 220 -Maximum 250}
+		return "$(RandomAdd);$(RandomAdd);$(RandomAdd)"
 	}
 
 	if ($GitBranch) {
