@@ -21,5 +21,7 @@ Set-Alias -Name sprj -Value Set-Projects
 # Custom Prompt
 # -------------
 
-. "$HOME\Scripts\PS_prompt.ps1"
-Set-PSReadLineOption -PromptText " > "
+if ($Env:WT_SESSION -or $Env:TERM_PROGRAM) {
+	. "$HOME\Scripts\colored_prompt.ps1"
+	Set-PSReadLineOption -PromptText " > "
+}
