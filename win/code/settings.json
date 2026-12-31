@@ -1,0 +1,56 @@
+{
+	// ---------
+	// Workbench
+	// ---------
+
+	"workbench.colorTheme": "Visual Studio Dark",
+	"workbench.secondarySideBar.defaultVisibility": "hidden",
+
+	// ------
+	// Editor
+	// ------
+
+	"editor.fontFamily": "Cascadia Code",
+	"editor.fontSize": 15,
+	"editor.lineHeight": 1.1,
+	"editor.fontLigatures": true,
+
+	"editor.insertSpaces": false,
+
+	"editor.unicodeHighlight.nonBasicASCII": false,
+	"editor.bracketPairColorization.enabled": false,
+	"editor.renderWhitespace": "boundary",
+
+	"editor.trimWhitespaceOnDelete": true,
+
+	// -----
+	// Files
+	// -----
+
+	"files.trimTrailingWhitespace": true,
+
+	// --------
+	// Terminal
+	// --------
+
+	"terminal.integrated.profiles.windows": {
+		"PowerShell": {
+			"path": "C:\\Program Files\\PowerShell\\7\\pwsh.exe"
+		}
+	},
+	"terminal.integrated.defaultProfile.windows": "PowerShell",
+
+	"terminal.integrated.fontFamily": "Cascadia Mono",
+	"terminal.integrated.fontSize": 15,
+	"terminal.integrated.lineHeight": 1.1,
+
+	"terminal.integrated.enablePersistentSessions": false,
+	"terminal.integrated.shellIntegration.decorationsEnabled": "never",
+	"terminal.integrated.initialHint": false,
+
+	// ----------
+	// Extensions
+	// ----------
+
+	"cSpell.language": "en,es"
+}
